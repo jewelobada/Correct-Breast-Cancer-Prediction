@@ -1,0 +1,6 @@
+Name: Jewel Obada
+Matric Number: 22CH032038
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Joblib
+Live URL of the Hosted Application: 
+GitHub Repository Link: 
